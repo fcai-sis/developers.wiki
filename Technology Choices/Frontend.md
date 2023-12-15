@@ -10,4 +10,4 @@ Well, Angular is a great framework (not really), but it is a lot more opinionate
 
 ## Blueprint.js
 
-Blueprint.js is a UI toolkit that provides us with a set of components that are built with React.js. It is a great choice for our use case, as it provides us with a set of useful components that we thought would make student affairs' life easier, like a table component that supports sorting and filtering, and a date picker component that supports selecting a range of dates, etc.
+Blueprint.js is a UI toolkit that is built with React.js. It is a great choice for our use case, as it provides us with a set of useful components that we thought will make student affairs employees' life easier, like a table component that supports sorting and filtering, and a date picker component that supports selecting a range of dates, etc.
