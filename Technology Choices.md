@@ -19,3 +19,17 @@ The original backend was built using MySQL, a relational database. While relatio
 MongoDB's horizontal scalability and sharding capabilities position it as the optimal choice for our project's anticipated growth. This architecture ensures our database system remains performant even under increased data loads.
 
 Also, one of the reasons we a opted for a NoSQL solution is the ambiguity we were dealing with in the beginning. Yes, it is a students information system, how creative could the data model get? Well, when we first started, we didn't get the help we were expecting from the university, and we had to figure out a lot of things on our own. This resulted in a lot of ambiguity in the data we were dealing with, and we had to change the structure of the database a lot of times. This is where MongoDB's flexibility comes in handy, as it allows us to change the structure of the database without having to worry about migrations and other issues that come with SQL solutions.
+
+# Frontend
+
+## React.js
+
+This is gonna be a short one. We chose React.js for the frontend because it is the most popular frontend framework out there, and it is the one we are most familiar with. It is also a great choice for our use case, as it is a component based framework, which means that we can easily reuse components across the application, which is a great way to ensure consistency across the application.
+
+You might be thinking: "Angular also provides a component based architecture, and it's also what the original frontend was built with, so why not use it?".
+
+Well, Angular is a great framework (not really), but it is a lot more opinionated than React.js, and it is not as flexible. It is also a lot more complex, and it has a steep learning curve, which is not ideal for a project that is being developed by a team of students who have assignments and exams to worry about.
+
+## Blueprint.js
+
+Blueprint.js is a UI toolkit that is built with React.js. It is a great choice for our use case, as it provides us with a set of useful components that we thought will make student affairs employees' life easier, like a table component that supports sorting and filtering, and a date picker component that supports selecting a range of dates, etc.
