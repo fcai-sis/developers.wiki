@@ -32,7 +32,9 @@ Well, Angular is a great framework (not really), but it is a lot more opinionate
 
 ## Chakra UI
 
-Chakra UI is a component library that provides a set of accessible and reusable components that can be used to build React applications. It is a great choice for our use case, as it provides a set of components that are easy to use and customize, and it is also very well documented.
+It was the simplest to setup, which allowed us to start producing MVPs right away. It also has a lot of components that are very useful for our use case, and it is very well documented.
+
+One of the key advantages of Chakra UI is its collection of components that are particularly useful for creating tutorials and guides for first-time users. Components like popovers, tooltips, overlays, and more, make it easier to provide interactive and informative experiences for users who are new to the system, improving the onboarding process and reducing the learning curve.
 
 ## TanStack Table
 
