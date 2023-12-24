@@ -38,4 +38,4 @@ One of the key advantages of Chakra UI is its collection of components that are 
 
 ## TanStack Table
 
-It's probably the coolest headless UI library out there. It is very well documented, and it provides a lot of features that make it easy to customize and use. Without it the development of the editable tables components in the student affairs employees' view would have probably taken a lot more time and effort.
+It's probably the coolest headless UI library out there. It is very well documented, and it provides a lot of features that make it easy to customize and use. Without it, the development of the editable table components in the student affairs employees' view would have probably taken a lot more time and effort.
