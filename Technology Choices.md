@@ -33,3 +33,7 @@ Well, Angular is a great framework (not really), but it is a lot more opinionate
 ## Chakra UI
 
 Chakra UI is a component library that provides a set of accessible and reusable components that can be used to build React applications. It is a great choice for our use case, as it provides a set of components that are easy to use and customize, and it is also very well documented.
+
+## TanStack Table
+
+It's probably the coolest headless UI library out there. It is very well documented, and it provides a lot of features that make it easy to customize and use. Without it the development of the editable tables components in the student affairs employees' view would have probably taken a lot more time and effort.
