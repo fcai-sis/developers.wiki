@@ -4,6 +4,10 @@ Our system architecture is designed around a microservices approach, where the b
 
 # Microservices Architecture
 
+## Why Microservices?
+
+Short answer is "Horizontal Scalability". The old system suffered from regular performance issues, especially during peak times, which is a result of the monolithic architecture it was built with.
+
 ## Backend Services
 
 Our backend is organized into microservices, each serving a specific function, often encapsulating an API. This modular approach allows for independent development, deployment, and scaling of services. Key characteristics include:
